@@ -17,9 +17,9 @@ test_cases:
   response: 7B806614700808000
 - expected_values:
     SEQUOIA_LAT_G: 0.18
-    SEQUOIA_LNG_G: -2.26
-    SEQUOIA_YAW_RATE: 4
-  response: 7B8066147098F8465
+    SEQUOIA_LNG_G: -2.18
+    SEQUOIA_YAW_RATE: 8
+  response: 7B806614709938834
 - expected_values:
     SEQUOIA_LAT_G: -0.16
     SEQUOIA_LNG_G: 2.28
