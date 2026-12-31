@@ -8,11 +8,6 @@ test_cases:
 - expected_values:
     SEQUOIA_LAT_G: 0
     SEQUOIA_LNG_G: -2.5
-    SEQUOIA_YAW_RATE: -18
-  response: 7B806614700806E7B
-- expected_values:
-    SEQUOIA_LAT_G: 0
-    SEQUOIA_LNG_G: -2.5
     SEQUOIA_YAW_RATE: 0
   response: 7B806614700808000
 - expected_values:
@@ -30,6 +25,11 @@ test_cases:
     SEQUOIA_LNG_G: 2.2
     SEQUOIA_YAW_RATE: -9
   response: 7B8066147F56E7718
+- expected_values:
+    SEQUOIA_LAT_G: -0.04
+    SEQUOIA_LNG_G: -2.36
+    SEQUOIA_YAW_RATE: -25
+  response: 7B8066147FE8A67AF
 - expected_values:
     SEQUOIA_LAT_G: -0.02
     SEQUOIA_LNG_G: 2.3
