@@ -1,0 +1,10 @@
+command_id: 7E0.0134
+test_cases:
+- expected_values:
+    LAMBDA11_CURRENT: 1.00012
+    O2S11_CURRENT: -0.02734
+  response: 7E806413480047FF9
+- expected_values:
+    LAMBDA11_CURRENT: 1.00528
+    O2S11_CURRENT: -0.01562
+  response: 7E806413480AD7FFC
