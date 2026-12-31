@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SEQUOIA_ODO: 385750
   response: 7E805612805E2D6
+- expected_values:
+    SEQUOIA_ODO: 387348
+  response: 7E805612805E914
